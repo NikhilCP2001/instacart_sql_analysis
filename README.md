@@ -1,4 +1,4 @@
-# Instacart-SQL-Analysis
+# Instacart SQL Analysis
 
 ## Overview
 
@@ -24,7 +24,12 @@ The project uses the following tables:
 
 ---
 
-## Technologies Used
+## Database Schema
+
+<img width="1123" height="590" alt="Instacart" src="https://github.com/user-attachments/assets/14d78bc4-6129-495d-b927-d83544e4f3bf" />
+
+
+## Tools Used
 
 * MySQL 8.0
 * MySQL Workbench
@@ -51,42 +56,42 @@ The project uses the following tables:
 
 ### Database Overview
 
-* Total customers
-* Total products
-* Total orders
-* Total departments
-* Total aisles
-* Average basket size
+- Total customers
+- Total products
+- Total orders
+- Total departments
+- Total aisles
+- Average basket size
 
 ### Customer Analysis
 
-* Customers with the most orders
-* Average orders per customer
-* Customers with the largest baskets
+- Customers with the most orders
+- Average orders per customer
+- Customers with the largest baskets
 
 ### Product Analysis
 
-* Most reordered products
-* Products never reordered
-* Product popularity ranking
-* Top 10 products in each department
+- 20 most reordered products
+- Products never reordered
+- Product popularity ranking
+- Top 10 products in each department
 
 ### Department & Aisle Analysis
 
-* Most popular departments
-* Least popular departments
-* Average department items per order
-* Most popular aisles and purchase percentage
-* Department popularity ranking
+- Most popular departments
+- Least popular departments
+- Average department items per order
+- Most popular aisles
+- Department popularity ranking
 
-### Shopping Behavior Analysis
+### Shopping Behaviour Analysis
 
-* Average days between orders
-* Shopping by hour of the day
-* Shopping periods (Morning, Afternoon, Evening, Night)
-* Weekend vs. weekday shopping
-* Busiest weekdays
-* Ranking of shopping hours by popularity
+- Average days between orders
+- Shopping time preferences
+- Weekend vs weekday shopping
+- Shopping periods
+- Busiest weekdays
+- Ranking of shopping hours by popularity
 
 ---
 
