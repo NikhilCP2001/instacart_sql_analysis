@@ -123,4 +123,4 @@ Through this project, I strengthened my understanding of:
 
 ## Author
 
-**Nikhil CP**
+**Nikhil**
