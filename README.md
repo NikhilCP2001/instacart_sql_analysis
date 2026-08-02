@@ -1,1 +1,121 @@
-# instacart-sql-analysis
+# Instacart-SQL-Analysis
+
+## Overview
+
+This project analyses the **Instacart Online Grocery Shopping Dataset** using **MySQL**. The goal is to uncover customer purchasing behaviour, shopping trends, and product popularity through SQL queries.
+
+The project demonstrates SQL skills including data aggregation, joins, subqueries, Common Table Expressions (CTEs), window functions, and business-oriented analysis.
+
+---
+
+## Dataset
+
+The analysis is based on the **Instacart Online Grocery Shopping Dataset**, which contains information about customers, orders, products, departments, aisles, and reordered items.
+
+## Tables
+
+The project uses the following tables:
+
+- **orders** – Contains customer order history, including order sequence, day of the week, hour of the day, and days since the previous order.
+- **order_products** – Contains the products included in each order. This table was created by merging **`order_products__prior`** and **`order_products__train`**, as the original dataset separates them for machine learning purposes.
+- **products** – Contains product names along with their corresponding aisle and department IDs.
+- **aisles** – Contains aisle information for each product.
+- **departments** – Contains department information for each product.
+
+---
+
+## Technologies Used
+
+* MySQL 8.0
+* MySQL Workbench
+
+---
+
+## SQL Concepts Demonstrated
+
+* SELECT statements
+* Aggregate functions (`COUNT`, `AVG`, `MAX`)
+* INNER JOINs
+* GROUP BY
+* ORDER BY
+* HAVING
+* CASE expressions
+* Subqueries
+* Common Table Expressions (CTEs)
+* Window Functions (`DENSE_RANK`)
+* Data aggregation and reporting
+
+---
+
+## Analysis Performed
+
+### Database Overview
+
+* Total customers
+* Total products
+* Total orders
+* Total departments
+* Total aisles
+* Average basket size
+
+### Customer Analysis
+
+* Customers with the most orders
+* Average orders per customer
+* Customers with the largest baskets
+
+### Product Analysis
+
+* Most reordered products
+* Products never reordered
+* Product popularity ranking
+* Top 10 products in each department
+
+### Department & Aisle Analysis
+
+* Most popular departments
+* Least popular departments
+* Average department items per order
+* Most popular aisles and purchase percentage
+* Department popularity ranking
+
+### Shopping Behavior Analysis
+
+* Average days between orders
+* Shopping by hour of the day
+* Shopping periods (Morning, Afternoon, Evening, Night)
+* Weekend vs. weekday shopping
+* Busiest weekdays
+* Ranking of shopping hours by popularity
+
+---
+
+## Key SQL Features
+
+This project demonstrates practical use of:
+
+* Multi-table joins
+* Aggregate calculations
+* Nested subqueries
+* CTEs for readable queries
+* Window functions for ranking
+* Conditional logic using `CASE`
+* Business-focused analytical queries
+
+---
+
+## Learning Outcomes
+
+Through this project, I strengthened my understanding of:
+
+* Writing efficient SQL queries
+* Performing exploratory data analysis with SQL
+* Working with normalised relational databases
+* Using window functions for ranking
+* Solving business-oriented analytical problems
+
+---
+
+## Author
+
+**Nikhil CP**
