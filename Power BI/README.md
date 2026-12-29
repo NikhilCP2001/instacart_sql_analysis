@@ -30,4 +30,4 @@ Interactive Power BI dashboard built using the Instacart Market Basket Analysis 
 
 ## Dashboard File
 
-[Download Instacart Power BI Dashboard (.pbix)](PASTE_RELEASE_ASSET_URL_HERE)
+[Download Instacart Power BI Dashboard (.pbix)](https://github.com/NikhilCP2001/instacart_sql_analysis/releases/download/v1.0.0/Instacart.pbix)
