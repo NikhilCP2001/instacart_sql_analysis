@@ -12,7 +12,26 @@ I also developed an interactive four-page Power BI dashboard to explore customer
 
 ## Dataset
 
-The analysis is based on the **Instacart Online Grocery Shopping Dataset**, which contains information about customers, orders, products, departments, aisles, and reordered items.
+The analysis is based on the **Instacart Online Grocery Shopping Dataset**, available on Kaggle.
+
+**Source:** [Instacart Online Grocery Basket Analysis Dataset – Kaggle](https://www.kaggle.com/datasets/yasserh/instacart-online-grocery-basket-analysis-dataset)
+
+The dataset contains anonymised customer order information, including products, departments, aisles, order timing, and reorder details.
+
+### Data Preparation
+
+The original dataset includes two separate files containing order-product information:
+
+- `order_products__prior.csv`
+- `order_products__train.csv`
+
+Both files were combined into a single `order_products` table to analyse the available order-product records together.
+
+The dataset originates from Instacart's Kaggle Market Basket Analysis competition, which focused on predicting products customers would purchase in their next order. This project uses the data for SQL-based analysis of customer purchasing behaviour, product popularity, and shopping trends.
+
+**Original Competition:** [Instacart Market Basket Analysis](https://www.kaggle.com/competitions/instacart-market-basket-analysis)
+
+*Note: The original competition dataset link is no longer available as a direct download. The dataset used in this project was obtained from the Kaggle copy linked above.*
 
 ## Tables
 
