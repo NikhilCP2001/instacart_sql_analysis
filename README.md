@@ -2,9 +2,11 @@
 
 ## Overview
 
-This project analyses the **Instacart Online Grocery Shopping Dataset** using **MySQL**. The goal is to uncover customer purchasing behaviour, shopping trends, and product popularity through SQL queries.
+This project analyses the **Instacart Online Grocery Shopping Dataset** using **MySQL** and **Power BI**. The goal is to uncover customer purchasing behaviour, shopping trends, and product popularity through SQL queries and interactive visualisations.
 
 The project demonstrates SQL skills including data aggregation, joins, subqueries, Common Table Expressions (CTEs), window functions, and business-oriented analysis.
+
+I also developed an interactive four-page Power BI dashboard to explore customer behaviour, product performance, department popularity, and shopping trends.
 
 ---
 
@@ -106,6 +108,14 @@ This project demonstrates practical use of:
 * Window functions for ranking
 * Conditional logic using `CASE`
 * Business-focused analytical queries
+
+---
+
+## Power BI Dashboard
+
+An interactive four-page dashboard was developed using Power BI to analyse Instacart shopping data.
+
+[View Power BI Dashboard and Screenshots](Power%20BI/README.md)
 
 ---
 
